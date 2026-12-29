@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-bane3.vercel.app/sitemap.xml
+Sitemap: https://portfolio-seven-xi-95.vercel.app/sitemap.xml
